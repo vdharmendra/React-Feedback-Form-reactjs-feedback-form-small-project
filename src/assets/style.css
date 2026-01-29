@@ -1,0 +1,140 @@
+/* RESET DEFAULT CSS */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAVIGATION BAR */
+nav {
+    /* background: linear-gradient(135deg, #4a90e2, #0077b6); */
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 12px 12px;
+}
+
+/* FORM CONTAINER */
+.form-submit {
+    max-width: 500px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.form-submit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* HEADING & TEXT */
+.form-submit h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+.form-submit p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* INPUT & TEXTAREA */
+.form-submit input,
+.form-submit textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-submit input:focus,
+.form-submit textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.5);
+    outline: none;
+}
+.form-submit textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* BUTTON */
+.form-submit button {
+    width: 100%;
+    padding: 1rem;
+    /* background: linear-gradient(135deg, #0077b6, #0096c7); */
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.form-submit button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.form-submit button:active {
+    transform: scale(0.98);
+}
+
+.form-submit {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #ffffff, #f0f4ff); /* soft gradient */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1), 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.form-submit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15), 0 6px 25px rgba(0, 0, 0, 0.08);
+    background: linear-gradient(145deg, #f8faff, #e6f0ff); /* subtle hover gradient */
+}
+/* SUCCESS MESSAGE */
+.success-message {
+    margin-top: 1rem;
+    text-align: center;
+    color: #2d6a4f; /* dark green */
+    background-color: #d8f3dc; /* light green */
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: fadeIn 0.5s ease;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .form-submit {
+        margin: 1rem;
+        padding: 2rem;
+    }
+    nav {
+        font-size: 1.3rem;
+        padding: 1rem;
+    }
+}
